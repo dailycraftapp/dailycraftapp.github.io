@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <rect width="108" height="108" rx="24" fill="#FFF6E9"/>
+  <g transform="translate(18.9, 18.9) scale(0.65)">
+    <!-- Cat Face Base -->
+    <path fill="#FA8231" d="M24,42 C24,42 20,22 36,26 C42,27.5 48,32 54,32 C60,32 66,27.5 72,26 C88,22 84,42 84,42 C92,50 94,66 84,78 C74,90 34,90 24,78 C14,66 16,50 24,42 Z"/>
+    <!-- Ears Inner -->
+    <path fill="#FFE7D6" d="M28,38 C28,38 26,27 34,30 C38,31.5 42,36 43,38 Z"/>
+    <path fill="#FFE7D6" d="M80,38 C80,38 82,27 74,30 C70,31.5 66,36 65,38 Z"/>
+    <!-- Eyes -->
+    <circle cx="38" cy="55" r="5" fill="#382923"/>
+    <circle cx="70" cy="55" r="5" fill="#382923"/>
+    <!-- Eye Highlights -->
+    <circle cx="36.5" cy="53.5" r="1.8" fill="#FFFFFF"/>
+    <circle cx="68.5" cy="53.5" r="1.8" fill="#FFFFFF"/>
+    <!-- Nose -->
+    <path fill="#DF6B4A" d="M51,62 L57,62 L54,66 Z"/>
+    <!-- Mouth -->
+    <path stroke="#382923" stroke-width="2" stroke-linecap="round" fill="none" d="M54,66 Q50,72 45,69 M54,66 Q58,72 63,69"/>
+    <!-- Cheeks -->
+    <ellipse cx="30" cy="62" rx="4" ry="3" fill="#FFAF99"/>
+    <ellipse cx="78" cy="62" rx="4" ry="3" fill="#FFAF99"/>
+  </g>
+</svg>
