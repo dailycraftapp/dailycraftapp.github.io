@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DailyCraftApp | Androidアプリ＆生活便利ツール</title>
-    <meta name="description" content="DailyCraftAppが開発するAndroidアプリのご紹介。堺市ごみ分別カレンダー、岸和田市ごみ分別、どちらがお得？価格比較計算機＆バーコード検索、ねこ図鑑クイズなど、毎日の暮らしを便利で楽しくするアプリとツールを提供しています。">
+    <meta name="description" content="DailyCraftAppが開発するAndroidアプリのご紹介。堺市ごみ分別カレンダー、岸和田市ごみ分別、海南市ごみ分別アプリ、どちらがお得？価格比較計算機＆バーコード検索、ねこ図鑑クイズなど、毎日の暮らしを便利で楽しくするアプリとツールを提供しています。">
     <style>
         :root {
             --primary: #2563EB;
@@ -136,6 +136,10 @@
         .badge-live {
             background-color: var(--green-light);
             color: #15803D;
+        }
+        .badge-upcoming {
+            background-color: #FEF3C7;
+            color: #B45309;
         }
         .app-header {
             display: flex;
@@ -333,7 +337,7 @@
         <div class="header-content">
             <span class="brand-badge">DailyCraftApp Official Portal</span>
             <h1>DailyCraftApp Apps &amp; Tools</h1>
-            <p>堺市・岸和田市のごみ分別スケジュールや、買い物がお得になる計算電卓など、日々の暮らしに役立つAndroidアプリ・ツールを開発しています。</p>
+            <p>堺市・岸和田市・海南市のごみ分別スケジュールや、買い物がお得になる計算電卓など、日々の暮らしに役立つAndroidアプリ・ツールを開発しています。</p>
             <a href="https://play.google.com/store/apps/developer?id=DailyCraftApp" target="_blank" rel="noopener noreferrer" class="header-btn">
                 <span>Google Play デベロッパーページを見る</span> →
             </a>
@@ -399,7 +403,34 @@
                 </div>
             </div>
 
-            <!-- 3. どちらがお得？価格比較計算機＆バーコード検索 -->
+            <!-- 3. 海南市ごみ分別アプリ -->
+            <div class="card">
+                <div>
+                    <span class="badge badge-upcoming">Google Play 配信予定</span>
+                    <div class="app-header">
+                        <img src="icon_kainan.svg" alt="海南市ごみ分別アプリ アイコン" class="app-icon">
+                        <div>
+                            <div class="app-name">海南市ごみ分別アプリ</div>
+                            <small style="color:var(--text-muted);">収集カレンダー＆分別検索・天気情報</small>
+                        </div>
+                    </div>
+                    <p class="app-desc">海南市内の各地区に対応！今日・明日のごみ出し予定や月間カレンダー、品目別の分別検索に加え、和歌山の天気予報やエコペット育成まで備えた住民向け便利アプリです。</p>
+                    <ul class="feature-list">
+                        <li>黒江・船尾、内海・大野、日方、巽・亀川、野上、下津町の全地区に対応</li>
+                        <li>今日・明日・7日間の収集予定＆月間カレンダー表示</li>
+                        <li>品目ごとの分別検索と拠点回収マップ・詳細ガイド</li>
+                        <li>和歌山県（北部・南部）の3日間天気予報＆前日・当日通知リマインダー</li>
+                    </ul>
+                </div>
+                <div class="btn-store" style="background-color: #64748B; cursor: default;">
+                    <span>Google Play 配信予定</span>
+                </div>
+                <div style="margin-top: 10px; text-align: center;">
+                    <a href="terms-kainan.html" style="color: var(--text-muted); font-size: 0.85rem; text-decoration: none;">利用規約 (Terms of Service)</a>
+                </div>
+            </div>
+
+            <!-- 4. どちらがお得？価格比較計算機＆バーコード検索 -->
             <div class="card">
                 <div>
                     <span class="badge badge-live">Google Play 配信中</span>
